@@ -17,6 +17,21 @@ Table methods are aim to examine the association and between the response variab
 
 Table methods are flexible but most of the time proper with cross-section data. Make sure that you are applying it properly.
 
+### Sample size and exact test
+
+Vanilla correspondence test with contingency tables is based on Chi-square distribution approximation, which requires
+- enough samples for each cell
+- enough samples for the whole table
+While the rule of thumb for each restriction is given by ‘at least 5’ and ‘at least 50’, An experimental design with error rate by 0.05, power by 0.8 and tested correlation level by 0.1, requires at least 800 samples for whole.
+
+If the sample size is too small or some of the cells has zero or small samples, then you should consider the exact test. Exact tests are developed for occasions when theoretical sample size is not approximately equal to your collected data (that means the Chi-square distribution approximation can not be used)
+
+Some of the exact tests
+- Fisher exact test
+- Boschloo exact test
+- 
+
+
 ## Table: 2x2
 ## Table: Rx2
 ## Table: RxC
