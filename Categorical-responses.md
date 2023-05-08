@@ -6,6 +6,9 @@ Analysis methods with categorical responses
 
 Methods for a single categorical response variable without any model assumptions. Theses methods are essential for general data analysis with categorical response data in **testing** correspondence and correlation.
 
+
+## Table methods
+
 Most of the methods are correlated with contingency tables. Contingency tables are essential tools for most cases data analysis work. Part of the reason is that you can hardly collect or compute the event table stored in databases since most of them is extremely large. But collecting frequency is much more easier with merely SQL knowledges.
 
 Also methods based on contingency tables are well developed, so you can fully trust the result with statistics offered if you do select the right method.
